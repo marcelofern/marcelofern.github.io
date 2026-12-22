@@ -10,6 +10,7 @@ ones in this list to be good enough to be shared with the public.
 - Asimov, Isaac - The Foundation Series.
 - Asimov, Isaac - The Robot Series.
 - Baoshu - The Redemption of Time ([review](assorted/library/the-redemption-of-time/index.md))
+- Brown, Dan - The Da Vinci Code ([review](assorted/library/the-da-vinci-code/index.md))
 - Cixin, Liu - Remembrance of Earth's Past Trilogy ([review](assorted/library/remembrance-of-earths-past/index.md))
 - Coelho, Paulo - The Alchemist ([review](assorted/library/the-alchemist/index.md))
 - Dickens, Charles - A Tale of Two Cities ([review](assorted/library/a-tale-of-two-cities/index.md))
@@ -29,6 +30,7 @@ ones in this list to be good enough to be shared with the public.
 - Herbert, Brian - Sandworms of Dune ([review](assorted/library/sandworms-of-dune/index.md)).
 - King, Stephen - 11/22/63 ([review](assorted/library/11_22_63/index.md)).
 - King, Stephen - The Green Mile ([review](assorted/library/the_green_mile/index.md)).
+- King, Stephen - The Shawshank Redemption ([review](assorted/library/the-shawshank-redemption/index.md)).
 - King, Stephen - The Stand ([review](assorted/library/the_stand/index.md)).
 - King, Stephen - Under the dome ([review](assorted/library/under_the_dome/index.md)).
 - Lee, Harper - To Kill a Mockingbird ([review](assorted/library/to-kill-a-mockingbird/index.md))
@@ -50,6 +52,7 @@ ones in this list to be good enough to be shared with the public.
 ## Computing
 
 - Abelson, Harold and Sussman, Gerald Jay - Structure and Interpretation of Computer Programs. ([notes](assorted/library/structure_and_interpretation_of_computer_programs/index.md))
+- Berman, Jules - Principles of Big Data. ([review](assorted/library/big-data-jules-berman/index.md))
 - Bryant, Randal and O'Hallaron, David - Computer Systems: A Programmer's Perspective. ([notes](assorted/library/computer_systems_a_programmers_perspective/index.md))
 - Burkov, Andriy - The Hundred Page Machine Learning Book
 - Duntemann, Jeff - x64 Assembly Language Step-by-step. ([notes](assorted/library/x64-assembly-language/index.md))
@@ -71,7 +74,9 @@ ones in this list to be good enough to be shared with the public.
 - Porcello, Eve - Learning GraphQL
 - Poulton, Nigel - Docker Deep Dive
 - Ritchie, Dennis and Kernighan, Brian - The C Programming Language
+- Rogov, Egor - PostgreSQL 14 Internals. ([notes](assorted/library/postgresql-14-internals/index.md))
 - Seacord, Robert - Effective C
+- Stevens, W. Richard and Rago, Stephen - Advanced Programming in the UNIX Environment. ([notes](assorted/library/advanced-programming-in-the-unix-environment/index.md))
 
 ## Mathematics
 
@@ -138,6 +143,7 @@ ones in this list to be good enough to be shared with the public.
 ## Politics
 
 - Caplan Bryan - The Myth of the Rational Voter. ([review](assorted/library/the-myth-of-the-rational-voter/index.md))
+- Fry, Julie and Glass, Hayden - Going Places: Migration, Economics and the Future of New Zealand. ([review](assorted/library/going-places/index.md))
 - Hager, Nicky - Dirty work: The Taxpayers' Union and New Zealand's Hard Right ([review](assorted/library/dirty-work/index.md))
 
 ## Music
