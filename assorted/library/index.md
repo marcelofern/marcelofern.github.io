@@ -3,6 +3,50 @@
 I don't necessarily like all the books that I have read. But I consider the
 ones in this list to be good enough to be shared with the public.
 
+## Fiction
+
+- Austen, Jane - Pride And Prejudice ([review](assorted/library/pride-and-prejudice/index.md))
+- Asimov, Isaac - The End of Eternity.
+- Asimov, Isaac - The Foundation Series.
+- Asimov, Isaac - The Robot Series.
+- Baoshu - The Redemption of Time ([review](assorted/library/the-redemption-of-time/index.md))
+- Cixin, Liu - Remembrance of Earth's Past Trilogy ([review](assorted/library/remembrance-of-earths-past/index.md))
+- Coelho, Paulo - The Alchemist ([review](assorted/library/the-alchemist/index.md))
+- Dickens, Charles - A Tale of Two Cities ([review](assorted/library/a-tale-of-two-cities/index.md))
+- Dostoevsky, Fyodor - Brothers Karamazov ([review](assorted/library/brothers-karamazov/index.md))
+- Dostoevsky, Fyodor - Crime and Punishment ([review](assorted/library/crime-and-punishment/index.md))
+- Dumas, Alexandre - The Count of Monte Cristo ([review](assorted/library/the-count-of-monte-cristo/index.md))
+- Egan, Greg - Permutation City.
+- Fitzgerald, Scott -  The Great Gatsby.
+- Freeman Austin - The Eye of Osiris ([review](assorted/library/the-eye-of-osiris/index.md))
+- Herbert, Frank - Dune.
+- Herbert, Frank - Dune Messiah. ([review](assorted/library/dune-messiah/index.md))
+- Herbert, Frank - Children of Dune.
+- Herbert, Frank - God Emperor of Dune. ([review](assorted/library/god-emperor-of-dune/index.md))
+- Herbert, Frank - Herectics of Dune.
+- Herbert, Frank - Chapterhouse: Dune.
+- Herbert, Brian - Hunters of Dune.
+- Herbert, Brian - Sandworms of Dune ([review](assorted/library/sandworms-of-dune/index.md)).
+- King, Stephen - 11/22/63 ([review](assorted/library/11_22_63/index.md)).
+- King, Stephen - The Green Mile ([review](assorted/library/the_green_mile/index.md)).
+- King, Stephen - The Stand ([review](assorted/library/the_stand/index.md)).
+- King, Stephen - Under the dome ([review](assorted/library/under_the_dome/index.md)).
+- Lee, Harper - To Kill a Mockingbird ([review](assorted/library/to-kill-a-mockingbird/index.md))
+- Lee, Harper - Go Set a Watchman ([review](assorted/library/go-set-a-watchman/index.md))
+- McCarthy, Cormac - The Road ([review](assorted/library/the-road/index.md))
+- McMurtry, Larry - Dead Man's Walk ([review](assorted/library/dead-mans-walk/index.md))
+- McMurtry, Larry - Comanche Moon ([review](assorted/library/comanche-moon/index.md))
+- McMurtry, Larry - Lonesome Dove ([review](assorted/library/lonesome-dove/index.md))
+- Marquez, Gabriel Garcia - One Hundred Years of Solitude ([review](assorted/library/one-hundred-years-of-solitude/index.md))
+- Orwell, George - 1984 ([review](assorted/library/1984/index.md))
+- Qntm, Ra ([review](assorted/library/ra/index.md))
+- Shusterman, Neal - Arc of a Scythe Series ([review](assorted/library/arc-of-a-scythe/index.md))
+- Tolkien, J. R. R. - The Hobbit.
+- Tolkien, J. R. R. - The Lord of The Rings Trilogy.
+- Tolstoy, Leo - Anna Karenina ([review](assorted/library/anna-karenina/index.md))
+- Weir Andy - Project Hail Mary ([review](assorted/library/project-hail-mary/index.md))
+
+
 ## Computing
 
 - Abelson, Harold and Sussman, Gerald Jay - Structure and Interpretation of Computer Programs. ([notes](assorted/library/structure_and_interpretation_of_computer_programs/index.md))
@@ -63,48 +107,6 @@ ones in this list to be good enough to be shared with the public.
 
 - Freud, Sigmund - Civilization and Its Discontents
 - Freud, Sigmund - The Interpretation of Dreams
-
-## Fiction
-
-- Austen, Jane - Pride And Prejudice ([review](assorted/library/pride-and-prejudice/index.md))
-- Asimov, Isaac - The End of Eternity.
-- Asimov, Isaac - The Foundation Series.
-- Asimov, Isaac - The Robot Series.
-- Baoshu - The Redemption of Time ([review](assorted/library/the-redemption-of-time/index.md))
-- Cixin, Liu - Remembrance of Earth's Past Trilogy ([review](assorted/library/remembrance-of-earths-past/index.md))
-- Coelho, Paulo - The Alchemist ([review](assorted/library/the-alchemist/index.md))
-- Dostoevsky, Fyodor - Brothers Karamazov ([review](assorted/library/brothers-karamazov/index.md))
-- Dostoevsky, Fyodor - Crime and Punishment ([review](assorted/library/crime-and-punishment/index.md))
-- Dumas, Alexandre - The Count of Monte Cristo ([review](assorted/library/the-count-of-monte-cristo/index.md))
-- Egan, Greg - Permutation City.
-- Fitzgerald, Scott -  The Great Gatsby.
-- Freeman Austin - The Eye of Osiris ([review](assorted/library/the-eye-of-osiris/index.md))
-- Herbert, Frank - Dune.
-- Herbert, Frank - Dune Messiah. ([review](assorted/library/dune-messiah/index.md))
-- Herbert, Frank - Children of Dune.
-- Herbert, Frank - God Emperor of Dune. ([review](assorted/library/god-emperor-of-dune/index.md))
-- Herbert, Frank - Herectics of Dune.
-- Herbert, Frank - Chapterhouse: Dune.
-- Herbert, Brian - Hunters of Dune.
-- Herbert, Brian - Sandworms of Dune ([review](assorted/library/sandworms-of-dune/index.md)).
-- King, Stephen - 11/22/63 ([review](assorted/library/11_22_63/index.md)).
-- King, Stephen - The Green Mile ([review](assorted/library/the_green_mile/index.md)).
-- King, Stephen - The Stand ([review](assorted/library/the_stand/index.md)).
-- King, Stephen - Under the dome ([review](assorted/library/under_the_dome/index.md)).
-- Lee, Harper - To Kill a Mockingbird ([review](assorted/library/to-kill-a-mockingbird/index.md))
-- Lee, Harper - Go Set a Watchman ([review](assorted/library/go-set-a-watchman/index.md))
-- McCarthy, Cormac - The Road ([review](assorted/library/the-road/index.md))
-- McMurtry, Larry - Dead Man's Walk ([review](assorted/library/dead-mans-walk/index.md))
-- McMurtry, Larry - Comanche Moon ([review](assorted/library/comanche-moon/index.md))
-- McMurtry, Larry - Lonesome Dove ([review](assorted/library/lonesome-dove/index.md))
-- Marquez, Gabriel Garcia - One Hundred Years of Solitude ([review](assorted/library/one-hundred-years-of-solitude/index.md))
-- Orwell, George - 1984 ([review](assorted/library/1984/index.md))
-- Qntm, Ra ([review](assorted/library/ra/index.md))
-- Shusterman, Neal - Arc of a Scythe Series ([review](assorted/library/arc-of-a-scythe/index.md))
-- Tolkien, J. R. R. - The Hobbit.
-- Tolkien, J. R. R. - The Lord of The Rings Trilogy.
-- Tolstoy, Leo - Anna Karenina ([review](assorted/library/anna-karenina/index.md))
-- Weir Andy - Project Hail Mary ([review](assorted/library/project-hail-mary/index.md))
 
 ## Health
 
